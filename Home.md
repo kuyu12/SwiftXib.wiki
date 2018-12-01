@@ -1,5 +1,3 @@
-# Home
-
 SwiftXib is an easy Xib loader
 
 ## How to use:
